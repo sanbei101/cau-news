@@ -209,15 +209,15 @@ wheels = [
 
 [[package]]
 name = "resend"
-version = "2.59.0"
+version = "2.61.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "requests" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/29/78/af86b24a9198ae5c2bec3187b2746bc3135bc2868c1d23386fd147a54b44/resend-2.59.0.tar.gz", hash = "sha256:a5c891fe5ddd83447dd1e01c172c4059be29cf51ba63e134e84cc454048a4cc4", size = 90690, upload-time = "2026-12-17T19:00:25.385Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/42/43/88df307f297cef69e5823c9d1b970e1428e69a9dcc8d6386635aaa443e38/resend-2.61.2.tar.gz", hash = "sha256:bfa57be7646351d05e8a2731db23ba64dc3835b1f9e36908f85574c3799afa30", size = 93382, upload-time = "2026-12-23T17:13:00.545Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/eb/0d/f4794e4f40ef1362a737715f7e6c08707b6579abf5c5cbd8d5f72d8329e7/resend-2.59.0-py3-none-any.whl", hash = "sha256:93b1a6f46732dd5b42ba29e485ff1ce8d7e3430878f61addf3c622df905d2356", size = 131617, upload-time = "2026-12-17T19:00:23.631Z" },
+    { url = "https://files.pythonhosted.org/packages/fa/02/401f1990e18e96adbb1593bd4d2f7d849970e9c27d753c0dfe59af06f957/resend-2.61.2-py3-none-any.whl", hash = "sha256:6d22066532a4b3cbaebfff130389875c2720fbe471d6731a94e3bb91f20886af", size = 134997, upload-time = "2026-12-23T17:12:58.999Z" },
 ]
 
 [[package]]
